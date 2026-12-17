@@ -1,0 +1,6 @@
+plugins { id 'com.android.application' }
+android {
+  namespace 'com.bravian.dlsbooster'
+  compileSdk 33
+  defaultConfig { applicationId 'com.bravian.dlsbooster'; minSdk 26; targetSdk 33; versionCode 1; versionName '1.0' }
+}
